@@ -264,22 +264,22 @@
       <article class="stats fade-in">
         <div class="stats-title"><span class="stats-dot"></span>contributions</div>
         <div class="stat-row">
-          <span class="stat-num shine" style="animation-delay: 7s">621</span>
+          <span class="stat-num shine" style="animation-delay: 7s">651</span>
           <span class="stat-line"></span>
           <span class="stat-label">this week</span>
         </div>
 <div class="stat-row">
-          <span class="stat-num shine" style="animation-delay: 8.5s">1,103</span>
+          <span class="stat-num shine" style="animation-delay: 8.5s">1,133</span>
           <span class="stat-line"></span>
           <span class="stat-label">this month</span>
         </div>
 <div class="stat-row">
-          <span class="stat-num shine" style="animation-delay: 10s">3,367</span>
+          <span class="stat-num shine" style="animation-delay: 10s">3,397</span>
           <span class="stat-line"></span>
           <span class="stat-label">this year</span>
         </div>
 <div class="stat-row">
-          <span class="stat-num shine" style="animation-delay: 11.5s">5,296</span>
+          <span class="stat-num shine" style="animation-delay: 11.5s">5,326</span>
           <span class="stat-line"></span>
           <span class="stat-label">all time</span>
         </div>
